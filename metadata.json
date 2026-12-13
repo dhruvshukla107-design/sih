@@ -1,0 +1,6 @@
+{
+  "name": "Tone Rewriter",
+  "description": "Rewrite emails into a formal or casual tone while preserving core facts, names, dates, and intent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
